@@ -1,0 +1,105 @@
+﻿[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.ejemplo:facturacion >-----------------------
+[INFO] Building facturacion 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.1:run (default-cli) > test-compile @ facturacion >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ facturacion ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ facturacion ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ facturacion ---
+[INFO] skip non existing resourceDirectory C:\Users\Usuario\Desktop\springavanzado-reto\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ facturacion ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.4.1:run (default-cli) < test-compile @ facturacion <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.1:run (default-cli) @ facturacion ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-06-14T22:15:00.084-06:00  INFO 11920 --- [facturacion] [           main] c.e.facturacion.FacturacionApplication   : Starting FacturacionApplication using Java 17.0.17 with PID 11920 (C:\Users\Usuario\Desktop\springavanzado-reto\target\classes started by Atomicbaton5 in C:\Users\Usuario\Desktop\springavanzado-reto)
+2026-06-14T22:15:00.086-06:00  INFO 11920 --- [facturacion] [           main] c.e.facturacion.FacturacionApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T22:15:01.045-06:00  INFO 11920 --- [facturacion] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T22:15:01.104-06:00  INFO 11920 --- [facturacion] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 1 JPA repository interface.
+2026-06-14T22:15:01.868-06:00  INFO 11920 --- [facturacion] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T22:15:01.883-06:00  INFO 11920 --- [facturacion] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T22:15:01.883-06:00  INFO 11920 --- [facturacion] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-14T22:15:01.941-06:00  INFO 11920 --- [facturacion] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T22:15:01.942-06:00  INFO 11920 --- [facturacion] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1815 ms
+2026-06-14T22:15:02.225-06:00  INFO 11920 --- [facturacion] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T22:15:02.282-06:00  INFO 11920 --- [facturacion] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-06-14T22:15:02.314-06:00  INFO 11920 --- [facturacion] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T22:15:02.599-06:00  INFO 11920 --- [facturacion] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T22:15:02.635-06:00  INFO 11920 --- [facturacion] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T22:15:02.805-06:00  INFO 11920 --- [facturacion] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:jwt user=SA
+2026-06-14T22:15:02.807-06:00  INFO 11920 --- [facturacion] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T22:15:02.830-06:00  WARN 11920 --- [facturacion] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-14T22:15:02.855-06:00  INFO 11920 --- [facturacion] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14T22:15:03.603-06:00  INFO 11920 --- [facturacion] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists "usuario" cascade 
+Hibernate: 
+    create table "usuario" (
+        "id" integer not null,
+        "autoridad" varchar(255),
+        "contrase±a" varchar(255),
+        "nombre_usuario" varchar(255),
+        primary key ("id")
+    )
+2026-06-14T22:15:03.639-06:00  INFO 11920 --- [facturacion] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T22:15:04.006-06:00  INFO 11920 --- [facturacion] [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-14T22:15:04.007-06:00  WARN 11920 --- [facturacion] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-14T22:15:04.065-06:00  WARN 11920 --- [facturacion] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T22:15:04.434-06:00  INFO 11920 --- [facturacion] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-06-14T22:15:04.748-06:00  INFO 11920 --- [facturacion] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:jwt'
+2026-06-14T22:15:04.879-06:00  INFO 11920 --- [facturacion] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-14T22:15:04.894-06:00  INFO 11920 --- [facturacion] [           main] c.e.facturacion.FacturacionApplication   : Started FacturacionApplication in 5.284 seconds (process running for 5.608)
+Hibernate: 
+    select
+        count(*) 
+    from
+        "usuario" u1_0
+Hibernate: 
+    select
+        u1_0."id",
+        u1_0."autoridad",
+        u1_0."contrase±a",
+        u1_0."nombre_usuario" 
+    from
+        "usuario" u1_0 
+    where
+        u1_0."id"=?
+Hibernate: 
+    insert 
+    into
+        "usuario"
+        ("autoridad", "contrase±a", "nombre_usuario", "id") 
+    values
+        (?, ?, ?, ?)
+Usuario developer creado correctamente.

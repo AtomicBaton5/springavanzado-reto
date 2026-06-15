@@ -1,0 +1,3 @@
+@echo off
+echo Deteniendo servicio facturacion...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8080" ^| find "LISTENING"') do (taskkill /F /PID %%a && echo Servicio detenido PID: %%a)
