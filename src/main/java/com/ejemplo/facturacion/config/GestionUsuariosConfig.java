@@ -27,9 +27,8 @@ public class GestionUsuariosConfig {
     private JPADetalleUsuariosService detalleUsuariosService;
 
     @Bean
-    public PasswordEncoder passwordEncoder() throws NoSuchAlgorithmException {
-        SecureRandom s = SecureRandom.getInstanceStrong();
-        return new BCryptPasswordEncoder(4, s);
+    public PasswordEncoder passwordEncoder() {
+    return new BCryptPasswordEncoder();
     }
 
     @Bean
@@ -46,20 +45,19 @@ public class GestionUsuariosConfig {
 
         http.csrf(csrf -> csrf.disable());
 
+        http.headers(headers -> headers.frameOptions(frame -> frame.disable()));
+
         http.sessionManagement(session ->
                 session.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
 
         http.authorizeHttpRequests(c -> c
-                // Endpoints públicos (sin token)
                 .requestMatchers("/autenticar").permitAll()
                 .requestMatchers("/actuator/health").permitAll()
-                // Todo lo demás requiere token JWT válido
+                .requestMatchers("/h2-console/**").permitAll()
                 .anyRequest().authenticated()
         );
 
         http.authenticationProvider(authenticationProvider());
-
-        // Agrega el filtro JWT antes del filtro de autenticación estándar
         http.addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);
 
         return http.build();
